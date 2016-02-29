@@ -3,7 +3,7 @@
 Esta wiki hace parte de la presentación del taller que encuentran en la sección de documentos. Aquí encontraran el código necesario para completar el taller así como la solución completa del mismo. 
 
 ## Creación del proyecto NodeJS
-Para crear un nuevo proyecto de Node, se utiliza la aplicación npm que nos permite administrar las dependencias y la creación de código.
+Para crear un nuevo proyecto de Node, se utiliza la aplicación npm que nos permite administrar las dependencias y la creación de código.   
 1. Crear una carpeta para el proyecto. El nombre no debe tener mayúsculas    
 2. Abrir la consola e ir a la carpeta anteriormente creada    
 3. Inicializar la aplicación a través de npm    
@@ -26,7 +26,7 @@ Este comando va a crear el directorio `node_modules` que contiene todas las depe
     |_ controllers
     |_ lib
   |_views
-```
+```  
 6. Crear el archivo `index.js`.   
 ```
 // Create express application
@@ -48,4 +48,18 @@ var server = app.listen(3000, function () {
   console.log('Example app listening at http://%s:%s', host, port);
 });
 ```
-
+7. Crear el archivo `index.html` dentro de la carpeta `views`
+```
+<html>
+	<head>
+		
+	</head>
+	<body>
+		Hola Mundo!
+	</body>
+</html>
+```
+8. Iniciar el servidor
+```
+> node index.js
+```
