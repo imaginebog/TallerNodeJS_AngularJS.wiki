@@ -13,16 +13,16 @@ Este comando va a crear el archivo `package.json` que contiene toda la informaci
    ```
 Este comando va a crear el directorio `node_modules` que contiene todas las dependencias.   
 * Crear toda la jerarquía de carpetas para el proyecto.   
-   ```
-   -my_page
-   |_ my_modules
-   |_ node_modules
-   |_ public
-     |_ js
-       |_ controllers
-       |_ lib
-     |_views
-   ```
+   
+   my_page   
+   * my_modules   
+   * node_modules   
+   |__ public   
+   ___|__ js   
+   ______|__ controllers   
+        |__ lib   
+      |__views   
+   
 * Crear el archivo `index.js`.   
    ```
    // Create express application
